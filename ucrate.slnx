@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="app/app.vcxproj" Id="77210c6e-b00f-4bde-997d-bdb007575fad" />
+  <Project Path="driver/driver.vcxproj" Id="51ddfecb-fe56-489f-9892-d3354b980fbb" />
+  <Project Path="gui/gui.vcxproj" Id="dcba63c4-721d-4f8d-8416-1b8cb70be6c9" />
+  <Project Path="server/server.vcxproj" Id="6251301a-b0df-41d4-b99b-1f70fb0b9599" />
+  <Project Path="test/test.vcxproj" Id="d5ba2ada-831d-4531-9eb8-cd5697721362" />
+</Solution>

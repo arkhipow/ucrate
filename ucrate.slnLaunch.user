@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "test\\test.vcxproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "app\\app.vcxproj",
+        "Action": "StartWithoutDebugging"
+      }
+    ]
+  }
+]
